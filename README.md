@@ -20,7 +20,7 @@ GitHub lưu code và lịch sử thay đổi. Mỗi người dùng Kaggle riêng
 
 YOLOX được ghim tại `6ddff4824372906469a7fae2dc3206c7aa4bbaee`. requirements.txt khóa 5 thư viện phụ theo lần chạy thành công. PyTorch/CUDA/Python vẫn do Kaggle cung cấp và phải được ghi lại mỗi phiên; đây chưa phải môi trường tái lập hoàn toàn bằng container. Không cài toàn bộ pip-freeze.txt vì file này là bản ghi toàn bộ môi trường Kaggle.
 
-## 2. Huy chuẩn bị quyền truy cập một lần
+## 2. Chuẩn bị quyền truy cập một lần
 
 1. GitHub repo → Settings → Collaborators → mời tài khoản từng bạn.
 2. Các bạn nhận lời mời. Không dùng chung tài khoản hoặc token.
