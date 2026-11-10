@@ -1,5 +1,6 @@
 """GPU/model smoke test without loading any dataset or training."""
 from pathlib import Path
+import argparse
 import json
 import platform
 import subprocess
@@ -33,8 +34,11 @@ if __name__ == '__main__':
         'output_shape': list(result.shape),
         'command': 'python scripts/check_environment.py',
     }
-    out = ROOT / 'reports'
-    out.mkdir(exist_ok=True)
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--output-dir', default=str(ROOT / 'reports'))
+    args = parser.parse_args()
+    out = Path(args.output_dir)
+    out.mkdir(parents=True, exist_ok=True)
     (out / 'environment.json').write_text(json.dumps(report, indent=2), encoding='utf-8')
     (out / 'pip-freeze.txt').write_text(subprocess.check_output([sys.executable, '-m', 'pip', 'freeze'], text=True), encoding='utf-8')
     (out / 'nvidia-smi.txt').write_text(subprocess.check_output(['nvidia-smi'], text=True), encoding='utf-8')
