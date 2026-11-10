@@ -1,0 +1,5 @@
+loguru
+thop
+ninja
+tabulate
+pycocotools
