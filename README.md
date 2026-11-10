@@ -4,7 +4,7 @@ Repo chung: https://github.com/dchwy/small-object-research
 
 GitHub lưu code và lịch sử thay đổi. Mỗi người dùng Kaggle riêng để sửa và chạy code, sau đó push nhánh của mình lên GitHub. Không cần GPU trên máy cá nhân và không cần push trước mỗi lần chạy thử.
 
-## 1. Trạng thái phần setup của Huy
+## 1. Trạng thái phần setup
 
 | Hạng mục | Trạng thái |
 |---|---|
