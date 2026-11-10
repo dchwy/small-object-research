@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "test": "random-weight forward only; no training or AP",
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "cuda_runtime": "13.0",
+  "gpu": "Tesla T4",
+  "gpu_memory_gib": 14.56219482421875,
+  "yolox_commit": "6ddff4824372906469a7fae2dc3206c7aa4bbaee",
+  "project_commit": "cd205c7c57a3f46ce5a5d005414160eaf4609f51",
+  "project_dirty": false,
+  "output_shape": [
+    1,
+    13125,
+    13
+  ],
+  "command": "python scripts/check_environment.py"
+}
