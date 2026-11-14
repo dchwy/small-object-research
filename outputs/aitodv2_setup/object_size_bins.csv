@@ -1,0 +1,19 @@
+split,size_bin,gt_count,percentage
+train,Below 2,62,0.0206
+train,Very Tiny,36801,12.2062
+train,Tiny,222446,73.7812
+train,Small,36681,12.1664
+train,Medium,5499,1.8239
+train,64+,5,0.0017
+val,Below 2,58,0.0772
+val,Very Tiny,10460,13.9314
+val,Tiny,54435,72.5007
+val,Small,8870,11.8138
+val,Medium,1257,1.6742
+val,64+,2,0.0027
+test,Below 2,128,0.034
+test,Very Tiny,46340,12.3206
+test,Tiny,275883,73.3499
+test,Small,46885,12.4655
+test,Medium,6877,1.8284
+test,64+,6,0.0016

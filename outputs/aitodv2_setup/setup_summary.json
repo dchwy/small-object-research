@@ -1,0 +1,49 @@
+{
+  "dataset": "AI-TOD-v2",
+  "seed": 42,
+  "input_size": [
+    800,
+    800
+  ],
+  "yolox_commit": "6ddff4824372906469a7fae2dc3206c7aa4bbaee",
+  "raw_images": {
+    "train": 11214,
+    "val": 2804,
+    "test": 14018
+  },
+  "raw_gt": {
+    "train": 301534,
+    "val": 75091,
+    "test": 376121
+  },
+  "clean_gt": {
+    "train": 301494,
+    "val": 75082,
+    "test": 376119
+  },
+  "bbox_corrections": {
+    "train": {
+      "clipped": 736,
+      "dropped": 40
+    },
+    "val": {
+      "clipped": 161,
+      "dropped": 9
+    },
+    "test": {
+      "clipped": 1522,
+      "dropped": 2
+    }
+  },
+  "yolox_train_loader_gt": 301494,
+  "max_labels_batch_test": 1727,
+  "diagnostic_val_images": 24,
+  "size_bin_definition": {
+    "Below 2": "[0,2)",
+    "Very Tiny": "[2,8)",
+    "Tiny": "[8,16)",
+    "Small": "[16,32)",
+    "Medium": "[32,64)",
+    "64+": "[64,inf)"
+  }
+}
