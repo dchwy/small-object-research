@@ -5,7 +5,7 @@ import sys
 
 COMMIT = '6ddff4824372906469a7fae2dc3206c7aa4bbaee'
 ROOT = Path(__file__).resolve().parents[1]
-YOLOX = Path('/kaggle/working/huy-demo-YOLOX')
+YOLOX = Path('/kaggle/working/YOLOX')
 
 def run(*args):
     subprocess.run(list(args), check=True)

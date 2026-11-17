@@ -43,7 +43,7 @@ Nguồn: [GitHub token và giới hạn collaborator](https://docs.github.com/en
 | Vị trí | Nội dung |
 |---|---|
 | /kaggle/working/team-project | Repo nhóm, sửa code ở đây |
-| /kaggle/working/huy-demo-YOLOX | Code upstream YOLOX riêng, không tự được push theo repo nhóm |
+| /kaggle/working/YOLOX | Code upstream YOLOX riêng, không tự được push theo repo nhóm |
 | /kaggle/input | Dataset gắn qua Add Input, chỉ đọc |
 | /kaggle/working/data | Dữ liệu đã chuẩn bị/giải nén nếu cần, nằm ngoài repo |
 | /kaggle/working/outputs | Checkpoint và output lớn, nằm ngoài repo |
