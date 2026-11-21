@@ -1,0 +1,28 @@
+{
+  "protocol_version": "huy_simota_v3_coco_finetune",
+  "yolox_repo": "/kaggle/working/YOLOX",
+  "data": "/kaggle/working/aitodv2_yolox_data",
+  "seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "diagnostic_seed": 42,
+  "epochs": 100,
+  "batch": 4,
+  "lr": 0.000625,
+  "warmup_epochs": 5,
+  "momentum": 0.9,
+  "weight_decay": 0.0005,
+  "eval_interval": 5,
+  "confidence": 0.001,
+  "nms": 0.65,
+  "max_dets": 1500,
+  "augmentation": "flip_0.5_hsv_1.0_no_mosaic_no_mixup_no_multiscale",
+  "selection": "EMA_epoch_100_primary_best_val_reference_only",
+  "loss": "upstream_YOLOX_no_L1_transition",
+  "candidate_pool": "upstream_SimOTA_unmodified",
+  "evaluation": "custom_COCO_on_clean_val_not_verified_AI_TOD_benchmark",
+  "initialization": "COCO_pretrained_YOLOX_S_full_finetune",
+  "pretrained_url": "https://github.com/Megvii-BaseDetection/YOLOX/releases/download/0.1.1rc0/yolox_s.pth"
+}
