@@ -1,0 +1,45 @@
+{
+  "dataset": "AI-TOD-v2",
+  "split": "train",
+  "input_hw": [
+    800,
+    800
+  ],
+  "yolox_commit": "6ddff4824372906469a7fae2dc3206c7aa4bbaee",
+  "diagnostic_images": 495,
+  "clean_gt": 301494,
+  "loader_retained_gt": 301393,
+  "size_metric": "sqrt(w_input*h_input); bins [2,8), [8,16), [16,32), [32,64)",
+  "grid_center": "(index + 0.5) * stride",
+  "center_radius": 1.5,
+  "candidate_definition": "YOLOX center prior only; center_radius=1.5; strict inequality; no additional in-box OR condition; candidate locations are not final matched positives",
+  "strides_standard": [
+    8,
+    16,
+    32
+  ],
+  "strides_fine": [
+    4,
+    8,
+    16,
+    32
+  ],
+  "n_anchors": {
+    "standard": 13125,
+    "fine": 53125
+  },
+  "index_order": "levels concatenated in the order of strides; row-major inside each level",
+  "join_keys": [
+    "ann_id",
+    "(image_id, loader_row_index) for loader-retained GT"
+  ],
+  "default_scope_steps_7_10": "in_diagnostic & retained_by_loader",
+  "yolox_crosscheck": "PASS (Standard and Fine; single-GT center prior and multi-GT union)",
+  "loader_crosscheck": "PASS (diagnostic images, TrainTransform flip=0 hsv=0)",
+  "outputs": [
+    "geometry_summary.csv",
+    "geometry_per_gt.csv",
+    "geometry_per_gt_diagnostic.csv",
+    "r_inside0_by_stride.png"
+  ]
+}

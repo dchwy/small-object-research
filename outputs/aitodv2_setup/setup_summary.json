@@ -36,8 +36,20 @@
     }
   },
   "yolox_train_loader_gt": 301494,
+  "gt_filtered_by_loader_train": 101,
   "max_labels_batch_test": 1727,
-  "diagnostic_val_images": 24,
+  "diagnostic": {
+    "split": "train",
+    "images": 495,
+    "gt_by_bin": {
+      "Very Tiny": 2706,
+      "Tiny": 15438,
+      "Medium": 1099,
+      "Small": 3460,
+      "Below 2": 2,
+      "64+": 1
+    }
+  },
   "size_bin_definition": {
     "Below 2": "[0,2)",
     "Very Tiny": "[2,8)",
@@ -45,5 +57,11 @@
     "Small": "[16,32)",
     "Medium": "[32,64)",
     "64+": "[64,inf)"
+  },
+  "sha256": {
+    "aitodv2_test.json": "71a59718776d2f297e43641bf37e5907c3158ee7c15dea2274d4b9d0a007570e",
+    "aitodv2_train.json": "510ccdbf0ea174c7949ab39267bb029f814b00253c78df7acd0d35897fedd81b",
+    "aitodv2_val.json": "ab17851c04288f7217e6b37c18e343a33f3494183c8f2045e21c8fcb9a87e207",
+    "diagnostic_train_ids.json": "3fb80f4ac327830054e9596c6b1ca355ca649dc5e977b3892d84c06e834265bf"
   }
 }
