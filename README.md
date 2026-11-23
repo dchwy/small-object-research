@@ -43,7 +43,7 @@ Nguồn: [GitHub token và giới hạn collaborator](https://docs.github.com/en
 | Vị trí | Nội dung |
 |---|---|
 | /kaggle/working/team-project | Repo nhóm, sửa code ở đây |
-| /kaggle/working/huy-demo-YOLOX | Code upstream YOLOX riêng, không tự được push theo repo nhóm |
+| /kaggle/working/YOLOX | Code upstream YOLOX riêng, không tự được push theo repo nhóm |
 | /kaggle/input | Dataset gắn qua Add Input, chỉ đọc |
 | /kaggle/working/data | Dữ liệu đã chuẩn bị/giải nén nếu cần, nằm ngoài repo |
 | /kaggle/working/outputs | Checkpoint và output lớn, nằm ngoài repo |
@@ -52,6 +52,28 @@ Nguồn: [GitHub token và giới hạn collaborator](https://docs.github.com/en
 | notes/<tên>/ | Ghi chú và báo cáo nhỏ của từng người |
 
 Nếu cần sửa YOLOX, phải lưu thay đổi thành module/adapter hoặc patch trong repo nhóm và ghi cách áp dụng. Sửa file ở checkout YOLOX riêng rồi push repo nhóm sẽ KHÔNG mang thay đổi đó lên GitHub.
+
+### Chạy notebook của Linh để chuẩn bị AI-TOD-v2
+
+Mỗi thành viên chạy [notebook của Linh](notebooks/cv_setup.ipynb) một lần trong phiên Kaggle cá nhân để tạo nhãn COCO sạch và liên kết tới ảnh gốc. Có thể dùng CPU cho bước này.
+
+1. Trong bản `Team_Kaggle.ipynb` của mình, bật **Internet**, chọn **Add Input** và gắn [dataset AI-TOD-v2 của nhóm](https://www.kaggle.com/datasets/amongus1504/tod-aitodv2-full). Notebook đọc hai thư mục `images/` và `annotations/` dưới `/kaggle/input/datasets/amongus1504/tod-aitodv2-full/`.
+2. Chạy các ô xác thực GitHub và clone/chọn nhánh cá nhân trong notebook nhóm. Nếu nhánh được tạo trước khi phần của Linh được merge, lưu các thay đổi đang làm rồi chạy `git("fetch", "origin")` và `git("merge", "origin/main")` như mục 7.
+3. Thêm một ô code trong **cùng notebook Kaggle** rồi chạy:
+
+   ```python
+   %run /kaggle/working/team-project/notebooks/cv_setup.ipynb
+   ```
+
+4. Khi ô chạy xong, xem dòng `Raw GT ... | Clean COCO GT ... | YOLOX loader GT ...`. Với dữ liệu Linh đã kiểm tra, train có **301.534 nhãn gốc**, **301.494 nhãn sạch** và loader đọc được **301.494 nhãn**. Có thể đối chiếu với [báo cáo lần chạy của Linh](outputs/aitodv2_setup/setup_summary.json). Nếu lỗi ngay lúc mở JSON gốc, kiểm tra lại dataset và đường dẫn ở bước 1.
+
+Trong các ô train hoặc phân tích tiếp theo, dùng `/kaggle/working/aitodv2_yolox_data` làm thư mục dữ liệu. Notebook đã chuẩn bị:
+
+- `images/` chứa liên kết đến ảnh gốc đã gắn qua Add Input.
+- `annotations/aitodv2_train.json`, `annotations/aitodv2_val.json` và `annotations/aitodv2_test.json` chứa nhãn sau khi xử lý bbox.
+- Báo cáo kiểm tra và hình minh họa của phiên hiện tại nằm riêng tại `/kaggle/working/aitodv2_setup/`.
+
+Có thể dùng lại các file này cho nhiều lần chạy model trong cùng phiên. Khi chuyển sang phiên Kaggle mới, nếu thư mục làm việc đã mất thì chạy lại các bước trên.
 
 ## 5. Viết và chạy code ngay trên Kaggle
 
