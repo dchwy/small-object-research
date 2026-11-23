@@ -6,18 +6,13 @@
     800
   ],
   "yolox_commit": "6ddff4824372906469a7fae2dc3206c7aa4bbaee",
-  "geometry_module_sha256": "954a1bd6182dc9f390cf65d801f3685ff43b64a6e041ed5e2dd2800a3c043d13",
-  "source_sha256": {
-    "clean_train": "510ccdbf0ea174c7949ab39267bb029f814b00253c78df7acd0d35897fedd81b",
-    "diagnostic_ids": "3fb80f4ac327830054e9596c6b1ca355ca649dc5e977b3892d84c06e834265bf"
-  },
   "diagnostic_images": 495,
   "clean_gt": 301494,
   "loader_retained_gt": 301393,
   "size_metric": "sqrt(w_input*h_input); bins [2,8), [8,16), [16,32), [32,64)",
   "grid_center": "(index + 0.5) * stride",
   "center_radius": 1.5,
-  "candidate_definition": "center prior only (upstream YOLOX 6ddff48), strict inequality; NOT the union with in-box wording of the PDF; not final matched positives",
+  "candidate_definition": "YOLOX center prior only; center_radius=1.5; strict inequality; no additional in-box OR condition; candidate locations are not final matched positives",
   "strides_standard": [
     8,
     16,
@@ -41,10 +36,10 @@
   "default_scope_steps_7_10": "in_diagnostic & retained_by_loader",
   "yolox_crosscheck": "PASS (Standard and Fine; single-GT center prior and multi-GT union)",
   "loader_crosscheck": "PASS (diagnostic images, TrainTransform flip=0 hsv=0)",
-  "outputs": {
-    "geometry_summary.csv": "fa3c894b6dd8ce58ac30d9d0f18641f7ab1672e907e72ff607a8ff80db2092b9",
-    "geometry_per_gt.csv": "209d2ed5cb9aedd2e020bd645110677894d7c79181b137dd297e24deefe14fea",
-    "geometry_per_gt_diagnostic.csv": "226be3afce8c453c61d84728a0e3e9aba5831c5cca053ea89d6198c0be45b9ab",
-    "r_inside0_by_stride.png": "ff89c707513cacae3cd79ea5bcb04f41a724d6edbd1a4780f0ed5fad20c1877c"
-  }
+  "outputs": [
+    "geometry_summary.csv",
+    "geometry_per_gt.csv",
+    "geometry_per_gt_diagnostic.csv",
+    "r_inside0_by_stride.png"
+  ]
 }
