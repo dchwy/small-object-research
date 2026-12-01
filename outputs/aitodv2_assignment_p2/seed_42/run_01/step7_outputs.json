@@ -1,0 +1,20 @@
+{
+  "fingerprint": "a2c5715887a96f28e0055f5fa182bb734e77c3b6994640de2df5dcb40b98f1eb",
+  "files": {
+    "step7_config.json": "747264261522e426f78af804be83d4e66fc8ec2dbe4b3d6c8bbb99dbb2b9b8b5",
+    "step7_gt.csv": "d11b4d2ed364e0bd4a8cd927f9467f259015f688c4b4cfa96602df5846631890",
+    "step7_per_gt.csv": "4e42a0903a59bd56264310d68a5e7fc95889a85665eb08e8ab6dfa99d2fe6873",
+    "step7_positives.parquet": "3da561b3949dd73d17e63f532e86ebfd6d44ef2d09028b7721a084e9d4a52a04",
+    "step7_summary.csv": "2f8747043a381d7521aad0a59032d8768b490bf6bda7d119b22b366e321151b4",
+    "step7_pairwise.csv": "cab440ad0230b2de267baf6e569d0b76d8423f07ec6b8f6df9e41f9c70ab233f",
+    "step7_sensitivity.csv": "9257c7094f76ab4131fb23480476df803b395b2e39921a8270480ca8711ef4b1",
+    "step7_checks.json": "ccfe75ff22f9c881a74d00bb212bc68240c0e222fae54592fe1d1377e1b482f5",
+    "geometry_count_differences.csv": "799b04cb1093944cda1edab3ae95b78ec53e532aa58ebef0da22b667679c154c",
+    "assignment_code.py": "5112574980274e84950ca62a95590ff603d1156827aa83dad8aa2ded3271153b"
+  },
+  "figures": [
+    "figures/assignment_comparison.png",
+    "figures/delta_q_ecdf.png",
+    "figures/sensitivity_heatmap.png"
+  ]
+}
